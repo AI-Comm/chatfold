@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Conversation Collapser",
+  "version": "0.3.0",
+  "description": "Hide older ChatGPT messages and keep only the most recent ones visible.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "ChatGPT Conversation Collapser",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
