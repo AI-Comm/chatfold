@@ -76,7 +76,5 @@ This extension is designed to be conservative:
 ├─ content.js
 ├─ popup.html
 ├─ popup.js
-├─ icons/
 ├─ README.md
-├─ LICENSE
-└─ SECURITY.md
+└─ LICENSE
