@@ -1,6 +1,6 @@
-# ChatFold
+# ChatFold - Collapse long conversations in ChatGPT
 
-ChatFold is a Chrome extension that keeps long ChatGPT conversations easier to read by hiding older turns and leaving only the most recent turns visible.
+ChatFold is a Chrome extension that keeps long ChatGPT conversations easier to read by hiding older turns and leaving only the most recent turns visible. Made by ChatGPT.
 
 ## Features
 
